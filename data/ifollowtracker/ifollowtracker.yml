@@ -1,0 +1,11 @@
+name: "iFollowTracker"
+description: "iFollowTracker is an Instagram tracker for public accounts: check who a public account recently followed, its latest followers and following changes, with no Instagram login. Free preview; a paid membership unlocks full lookups and weekly re-checks."
+source_url: "https://www.ifollowtracker.com/"
+category: "Social Analytics"
+tags:
+  - "freemium"
+  - "analytics"
+  - "instagram"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ifollowtracker.com.ico"
+markdown: "## Pricing\n\nFreemium. A free preview for any public profile with no Instagram login; a paid membership unlocks full lookups, and plans re-check a tracked profile weekly after the first complete check.\n\n## Links\n\n- Website: <https://www.ifollowtracker.com/>\n"
+updated_at: "2026-12-10 23:40"
