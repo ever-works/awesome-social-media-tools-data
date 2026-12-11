@@ -1,5 +1,5 @@
 name: "BulkPublish"
-description: "BulkPublish (https://www.bulkpublish.com) schedules and publishes posts to 15 networks, including Facebook, Instagram, X, TikTok, YouTube, LinkedIn, Threads, Bluesky and Pinterest, from one visual calendar, with analytics, comment replies and a team inbox. It also offers an API and an open-source MCP server for AI agents."
+description: "BulkPublish schedules and publishes posts to 15 networks, including Facebook, Instagram, X, TikTok, YouTube, LinkedIn, Threads, Bluesky and Pinterest, from one visual calendar, with analytics, comment replies and a team inbox. It also offers an API and an open-source MCP server for AI agents."
 source_url: "https://www.bulkpublish.com/"
 category: "Scheduling & Publishing"
 tags:
@@ -8,5 +8,5 @@ tags:
   - "api"
   - "analytics"
 icon_url: "https://icons.duckduckgo.com/ip3/www.bulkpublish.com.ico"
-markdown: "## Pricing\n\nFreemium. Free plan with 3 channels; Pro $13.99 a month and Business $39.99 a month.\n\n## Links\n\n- Website: <https://www.bulkpublish.com/>\n- AI Toolkit (MCP server and agent skills): <https://github.com/azeemkafridi/bulkpublish-ai-toolkit>\n"
+markdown: "## Pricing\n\nFreemium. Free plan with 3 channels; Pro $13.99 a month and Business $39.99 a month.\n\n## Links\n\n- Website: <https://www.bulkpublish.com/>\n- AI Toolkit (MCP server and agent skills): <https://github.com/bulkpublish/bulkpublish-ai-toolkit>\n"
 updated_at: "2026-12-11 11:00"
