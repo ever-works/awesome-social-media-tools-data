@@ -1,0 +1,10 @@
+name: "SnapDataHub"
+description: "SnapDataHub is a Snapchat analytics site: look up public Snapchat creator profiles, Spotlight performance and engagement metrics, built from public Snapchat data."
+source_url: "https://snapdatahub.com/"
+category: "Social Analytics"
+tags:
+  - "analytics"
+  - "snapchat"
+icon_url: "https://icons.duckduckgo.com/ip3/snapdatahub.com.ico"
+markdown: "## Links\n\n- Website: <https://snapdatahub.com/>\n"
+updated_at: "2026-12-11 17:00"
