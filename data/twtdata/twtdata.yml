@@ -1,0 +1,10 @@
+name: "twtData"
+description: "twtData is an X (Twitter) data tool: export the followers, following or tweets of any public X account to CSV. Its trending-topics pages for the world and for each country are free."
+source_url: "https://twtdata.com/"
+category: "Social Analytics"
+tags:
+  - "analytics"
+  - "twitter"
+icon_url: "https://icons.duckduckgo.com/ip3/twtdata.com.ico"
+markdown: "## Links\n\n- Website: <https://twtdata.com/>\n- Free X trends: <https://twtdata.com/twitter-trends/>\n"
+updated_at: "2026-12-11 17:00"
