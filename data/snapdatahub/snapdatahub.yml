@@ -1,0 +1,10 @@
+name: "SnapDataHub"
+description: "SnapDataHub is a Snapchat analytics site: look up public Snapchat creator profiles, Spotlight performance and engagement metrics, built from public Snapchat data. Profile lookups are free; paid plans from $49/month add creator search with contact details, filters and CSV export."
+source_url: "https://snapdatahub.com/"
+category: "Social Analytics"
+tags:
+  - "freemium"
+  - "analytics"
+icon_url: "https://icons.duckduckgo.com/ip3/snapdatahub.com.ico"
+markdown: "## Pricing\n\nFreemium. Free profile lookups and creator tools; paid plans from $49/month for creator search with contact details and CSV export.\n\n## Links\n\n- Website: <https://snapdatahub.com/>\n"
+updated_at: "2026-12-12 08:09"
