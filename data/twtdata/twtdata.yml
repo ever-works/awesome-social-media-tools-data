@@ -1,0 +1,11 @@
+name: "twtData"
+description: "twtData is a Twitter/X data tool that exports any public account's followers, following, tweets, lists and Spaces to CSV for marketing research and competitor analysis. Pay per record with the exact price shown before you pay: from $0.60 per 1,000 records, $5.99 minimum order."
+source_url: "https://twtdata.com/"
+category: "Social Analytics"
+tags:
+  - "paid"
+  - "analytics"
+  - "twitter"
+icon_url: "https://icons.duckduckgo.com/ip3/twtdata.com.ico"
+markdown: "## Pricing\n\nPay per record: from $0.60 per 1,000 records, falling with volume, $5.99 minimum order. The exact price is shown before payment.\n\n## Links\n\n- Website: <https://twtdata.com/>\n"
+updated_at: "2026-12-15 04:45"
