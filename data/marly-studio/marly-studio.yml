@@ -1,0 +1,12 @@
+name: "Marly Studio"
+description: "Marly Studio turns Twitch, Kick, and TikTok stream VOD links into vertical 9:16 shorts, using an LLM to find the strongest moments and cutting them at the source frame rate up to 60fps."
+source_url: "https://marly.studio/"
+category: "AI Social Content"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "ai-powered"
+  - "tiktok"
+icon_url: "https://icons.duckduckgo.com/ip3/marly.studio.ico"
+markdown: "## Pricing\n\nFreemium: guests clip up to 4 hours of video a week with no sign-up and a small watermark; paid plans remove the watermark.\n\n## Links\n\n- Website: <https://marly.studio/>\n"
+updated_at: "2026-12-17 23:05"
