@@ -1,0 +1,11 @@
+name: "monologue"
+description: "monologue is a live text-streaming social platform on the web, built as a text-first alternative to live video. A broadcaster types and the audience reads along word by word. Viewers react, vote in polls, make predictions with channel points, make clips, follow and tip creators through Stripe. The broadcaster controls visibility (public, contacts or link only), how long a broadcast stays up and who can watch. Watching public broadcasts needs no account, and sign-in uses passkeys with an emailed code as the fallback. Published by Great Work LLC."
+source_url: "https://monologue.social/?ref=everworks"
+category: "Scheduling & Publishing"
+tags:
+  - "freemium"
+  - "scheduling"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/monologue.social.ico"
+markdown: "## Overview\n\nmonologue is a live text-streaming social platform on the web, built as a text-first alternative to live video. A broadcaster types and the audience reads along word by word. Viewers react, vote in polls, make predictions with channel points, make clips, follow and tip creators through Stripe. The broadcaster controls visibility (public, contacts or link only), how long a broadcast stays up and who can watch. Watching public broadcasts needs no account, and sign-in uses passkeys with an emailed code as the fallback. Published by Great Work LLC.\n\n## Features\n\n- Live text: viewers see every word as you type it\n- Reactions and tips from the audience, paid out through Stripe Connect\n- Polls and predictions with channel points\n- Clips, shoutouts and raids\n\n## Pricing\n\nPaid. Starts at $0.\n\n## Links\n\n- Website: <https://monologue.social/?ref=everworks>\n"
+updated_at: "2026-12-17 10:44"
