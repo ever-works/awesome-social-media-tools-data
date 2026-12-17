@@ -1,0 +1,11 @@
+name: "igtrackr"
+description: "igtrackr is an Instagram follower tracker and analytics tool for public accounts: recent follows, engagement rate, top posts and posting times. It reads public data only, with no Instagram password."
+source_url: "https://igtrackr.com/"
+category: "Social Analytics"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "analytics"
+icon_url: "https://icons.duckduckgo.com/ip3/igtrackr.com.ico"
+markdown: "## Pricing\n\nFreemium. A free account (no card) gives 1 profile analysis a day and 1 run of each tool. Pro is $12 a month, or $59 billed yearly.\n\n## Links\n\n- Website: <https://igtrackr.com/>\n- Pricing: <https://igtrackr.com/pricing>\n"
+updated_at: "2026-12-18 05:00"
