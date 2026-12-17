@@ -1,0 +1,11 @@
+name: "LinkedIn Post Search API"
+description: "Searches public LinkedIn posts by keyword, name, phrase or hashtag and returns each post as JSON with full text, author and headline, date, reactions, comments, images and links, filtered by past day, week, month or a date range. Runs on Apify over REST or a remote MCP server for AI agents. It is an unofficial API, not a LinkedIn product."
+source_url: "https://alphaosint.com/sources/linkedin-post-search-api/"
+category: "Social Listening"
+tags:
+  - "api"
+  - "paid"
+  - "listening"
+icon_url: "https://icons.duckduckgo.com/ip3/alphaosint.com.ico"
+markdown: "## Pricing\n\nPaid. Pay per post on your own Apify account; Apify's free monthly credit covers light use.\n\n## Links\n\n- Website: <https://alphaosint.com/sources/linkedin-post-search-api/>\n- API and current prices: <https://apify.com/johnvc/linkedin-post-search-api>\n"
+updated_at: "2026-12-17 23:27"
