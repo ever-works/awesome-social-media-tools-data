@@ -1,0 +1,11 @@
+name: "Octopost"
+description: "Octopost is a social media MCP server, REST API and web app. Connect X, Bluesky, Mastodon, LinkedIn, Threads or Instagram once, and AI agents such as Claude Code, Cursor, Codex or ChatGPT, or your own scripts, post through it. It splits native X threads, handles character limits, schedules posts, publishes from a queue at set intervals, and can hold posts in an approval queue with approve links sent by email. Plans from $29/month after a 7-day trial for $1."
+source_url: "https://octopost.ink/"
+category: "Scheduling & Publishing"
+tags:
+  - "paid"
+  - "api"
+  - "scheduling"
+icon_url: "https://icons.duckduckgo.com/ip3/octopost.ink.ico"
+markdown: "## Overview\n\nOctopost is a social media MCP server, REST API and web app. Connect X, Bluesky, Mastodon, LinkedIn, Threads or Instagram once, and AI agents such as Claude Code, Cursor, Codex or ChatGPT, or your own scripts, post through it. It splits native X threads, handles character limits, schedules posts, publishes from a queue at set intervals, and can hold posts in an approval queue with approve links sent by email. Plans from $29/month after a 7-day trial for $1.\n\n## Features\n\n- MCP server (OAuth 2.1 or API key), REST API, webhooks and CLI\n- X, Bluesky, Mastodon, LinkedIn (personal profiles), Threads, Instagram (business and creator accounts) and YouTube video uploads\n- Native X threads, character limits handled\n- Schedule, interval queue, evergreen posts and RSS-to-post\n\n## Pricing\n\nPaid. Starts at $29/month ($290/year), after a 7-day trial for $1.\n\n## Links\n\n- Website: <https://octopost.ink/>\n"
+updated_at: "2026-12-18 12:27"
