@@ -1,5 +1,5 @@
 name: "Chime Scheduler"
-description: "Chime Scheduler is an MCP server that lets ChatGPT, Claude and other AI apps write, schedule and publish posts to LinkedIn, X, YouTube, Pinterest, Bluesky, Mastodon, Google Business Profile, WordPress, Hashnode, Dev.to, Telegram, Slack, Discord, Nostr and Lemmy, straight from the chat."
+description: "Chime Scheduler is an MCP server that lets ChatGPT, Claude and other AI apps write, schedule and publish posts to LinkedIn, X, Facebook Pages, Instagram, Threads, YouTube, Pinterest, Bluesky, Mastodon, Google Business Profile, WordPress, Hashnode, Dev.to, Telegram, Slack, Discord, Nostr and Lemmy, straight from the chat."
 source_url: "https://schedule.getchime.co/"
 category: "Scheduling & Publishing"
 tags:
