@@ -1,0 +1,12 @@
+name: "Social0"
+description: "Social0 schedules posts to X, LinkedIn, Instagram, Facebook Pages, Threads, TikTok, YouTube, Pinterest, Bluesky and Mastodon, with a REST API, CLI and MCP server on every plan, including the free one."
+source_url: "https://social0.app/"
+category: "Scheduling & Publishing"
+tags:
+  - "free-plan"
+  - "freemium"
+  - "api"
+  - "scheduling"
+icon_url: "https://icons.duckduckgo.com/ip3/social0.app.ico"
+markdown: "## Pricing\n\nFreemium. The free plan covers 3 accounts and 10 posts in total. Creator is $29/month (15 accounts) and Agency is $59/month (59 accounts, then $1 for each extra one).\n\n## Links\n\n- Website: <https://social0.app/>\n- MCP: <https://social0.app/mcp>\n"
+updated_at: "2026-12-22 11:55"
