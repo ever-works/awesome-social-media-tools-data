@@ -1,0 +1,11 @@
+name: "Maestro Ad Watch"
+description: "Compare two advertisers’ recent LinkedIn or Meta ads by format and call to action. Open the original ads or download the sample as a CSV."
+source_url: "https://maestrogtm.com/ad-watch/"
+category: "Agency Tools"
+tags: 
+  - free-plan
+  - agency
+  - analytics
+icon_url: "https://maestrogtm.com/assets/maestro-icon.svg"
+markdown: "## Overview\n\nEnter two advertiser names and choose LinkedIn or Meta. The browser displays up to ten recent ads per advertiser, grouped by format and button label. A team can export the sample to compare headlines and calls to action before writing a brief.\n\nAds with different IDs can share the same creative. The sample shows what ran, not what an advertiser spent or which ads converted.\n\n## Pricing\n\nFree browser-based beta. No account required.\n\n## Links\n\n- [Compare advertisers](https://maestrogtm.com/ad-watch/)\n- [Source and usage notes](https://github.com/timkeeeeeen/maestro-ad-watch)\n"
+updated_at: "2026-12-22 15:33"
