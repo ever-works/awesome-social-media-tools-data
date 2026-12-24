@@ -1,0 +1,13 @@
+name: "Publora"
+description: "Publora schedules and publishes posts to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram, with a REST API and MCP server on every plan, including the free one."
+source_url: "https://publora.com/"
+category: "Scheduling & Publishing"
+tags:
+  - "free-plan"
+  - "freemium"
+  - "api"
+  - "scheduling"
+  - "agency"
+icon_url: "https://icons.duckduckgo.com/ip3/publora.com.ico"
+markdown: "## Pricing\n\nFreemium. The free Starter plan covers 3 accounts, 15 posts a month, 3 scheduled posts at a time and scheduling up to 7 days ahead, on every network except X. Pro is $5.99/month per account for the first 5 accounts, with lower prices for more, and includes X. Agency is from $59/month for 10 accounts, with client workspaces and one-link client approvals.\n\n## Links\n\n- Website: <https://publora.com/>\n- API docs: <https://docs.publora.com/>\n- MCP: <https://docs.publora.com/mcp/client-setup>\n"
+updated_at: "2026-12-24 13:25"
