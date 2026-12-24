@@ -1,0 +1,12 @@
+name: "Sofia"
+description: "Sofia helps small businesses draft and schedule posts for Instagram, Facebook, LinkedIn and X. Teams can compare post performance and connect an AI assistant through a hosted MCP server."
+source_url: "https://www.sofia-post.com/en"
+category: "Scheduling & Publishing"
+tags:
+  - "free-plan"
+  - "freemium"
+  - "api"
+  - "scheduling"
+icon_url: "https://icons.duckduckgo.com/ip3/sofia-post.com.ico"
+markdown: "## Pricing\n\nFree for up to four posts per network per month. Paid plans start at €9 per location per month.\n\n## Links\n\n- Website: <https://www.sofia-post.com/en>\n- Pricing: <https://www.sofia-post.com/en/pricing>\n- MCP documentation: <https://docs.sofia-post.com/en/developers/mcp>\n"
+updated_at: "2026-12-24 17:23"
