@@ -1,0 +1,11 @@
+name: "Autoposting"
+description: "AI social media scheduler that writes and schedules posts for X, LinkedIn, Instagram, Threads and YouTube."
+source_url: "https://autoposting.ai/"
+category: "Scheduling & Publishing"
+tags:
+  - "scheduling"
+  - "paid"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/autoposting.ai.ico"
+markdown: "## Details\n\nAutoposting is an AI social media scheduler. It writes and schedules posts for X, LinkedIn, Instagram, Threads and YouTube, with an MCP server for AI agents.\n\n## Pricing\n\nPaid, with a 3-day trial and no free plan. Starter is $10 a month, Pro $25 a month and Unlimited $49 a month.\n\n## Links\n\n- Website: <https://autoposting.ai/>\n- MCP server: <https://github.com/Autoposting-ai/autoposting-mcp>\n"
+updated_at: "2026-12-25 02:25"
