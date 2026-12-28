@@ -1,5 +1,5 @@
 name: "Chime Scheduler"
-description: "Chime Scheduler is an MCP server that lets ChatGPT, Claude and other AI apps write, schedule and publish posts to LinkedIn, X, Facebook Pages, Instagram, Threads, YouTube, Pinterest, Bluesky, Mastodon, Google Business Profile, WordPress, Hashnode, Dev.to, Telegram, Slack, Discord, Nostr and Lemmy, straight from the chat."
+description: "Chime Scheduler is an MCP server that lets ChatGPT, Claude and other AI apps write, schedule and publish posts to LinkedIn, X, Facebook Pages, Instagram, Threads, TikTok, YouTube, Pinterest, Bluesky, Mastodon, Google Business Profile, WordPress, Ghost, Hashnode, Dev.to, Telegram, Slack, Discord, Nostr and Lemmy, straight from the chat."
 source_url: "https://schedule.getchime.co/"
 category: "Scheduling & Publishing"
 tags:
@@ -7,5 +7,5 @@ tags:
   - "scheduling"
   - "ai-powered"
 icon_url: "https://raw.githubusercontent.com/wednesday-solutions/chime-scheduler/main/logo.png"
-markdown: "## Pricing\n\nFree, with no channel or post limit, except X: 5 cents a post, 75 cents with a link, from prepaid credit.\n\n## Links\n\n- Website: <https://schedule.getchime.co/>\n- MCP server: <https://schedule.getchime.co/mcp>\n"
+markdown: "## Pricing\n\nFree for any number of channels, up to 25 posts a day per account. X is the exception: 5 cents a post, 75 cents with a link, from prepaid credit.\n\n## Links\n\n- Website: <https://schedule.getchime.co/>\n- MCP server: <https://schedule.getchime.co/mcp>\n"
 updated_at: "2026-12-14 12:00"
