@@ -1,0 +1,13 @@
+name: "SchedulePost"
+description: "Web app that schedules one short video or photo post to TikTok, YouTube Shorts, Instagram Reels, Facebook Reels and Telegram, with a queue, batch upload, analytics, a REST API and an MCP server for AI assistants."
+source_url: "https://schedulepost.fulinlabs.com/"
+category: "Scheduling & Publishing"
+tags:
+  - "free-plan"
+  - "freemium"
+  - "api"
+  - "scheduling"
+  - "tiktok"
+icon_url: "https://icons.duckduckgo.com/ip3/schedulepost.fulinlabs.com.ico"
+markdown: "## Pricing\n\nFreemium. Free: 3 channels and 30 posts a month, no credit card. Creator: $12 a month for 15 channels. Studio: $29 a month for 50 channels. Paid plans have unlimited posts.\n\n## Links\n\n- Website: <https://schedulepost.fulinlabs.com/>\n"
+updated_at: "2026-12-27 21:00"
