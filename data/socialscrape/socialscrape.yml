@@ -1,0 +1,11 @@
+name: "SocialScrape"
+description: "API and remote MCP server that returns profiles, posts, comments, search results, ad libraries and video transcripts from 29 social platforms, including TikTok, Instagram, YouTube, X, Reddit and LinkedIn, in one JSON format. For teams building listening, creator research or ad research into their own product."
+source_url: "https://socialscrape.dev"
+category: "Social Listening"
+tags:
+  - "api"
+  - "paid"
+  - "listening"
+icon_url: "https://icons.duckduckgo.com/ip3/socialscrape.dev.ico"
+markdown: "## Pricing\n\nPaid, with 100 free credits at sign-up and no card. Monthly plans start at $27 for 18,000 credits, and one-time packs at $13 for 1,000. Most calls cost 1 credit; failed calls are free.\n\n## Links\n\n- Website: <https://socialscrape.dev>\n- Documentation: <https://socialscrape.dev/docs>\n- Pricing: <https://socialscrape.dev/pricing>\n"
+updated_at: "2026-12-29 09:20"
