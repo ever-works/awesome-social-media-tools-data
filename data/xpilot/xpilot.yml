@@ -1,0 +1,12 @@
+name: "XPilot"
+description: "Seven rankings of trending X (Twitter) posts and creators on the web, with a Chrome extension for AI drafts, scheduling and account analytics."
+source_url: "https://xpilot.one/en/"
+category: "Social Analytics"
+tags:
+  - "freemium"
+  - "analytics"
+  - "scheduling"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/xpilot.one.ico"
+markdown: "## Details\n\nXPilot ranks posts and creators on X by views per hour, total views, small-account breakouts and other measures. The website also has a studio for planning threads, an advanced search builder, a character counter and a public visibility check.\n\nThe Chrome extension works inside X. It drafts posts and replies with AI for review before they are sent, one by one or in batches, schedules posts, likes comments under your own posts in batches and shows account analytics.\n\n- Independent of X Corp.\n- Maker: leo77, a solo developer\n\n## Pricing\n\nThe rankings on the website are free. The Chrome extension has a 7-day trial without a card, then Pro passes at $4.49 for one month, $12.49 for three or $44.90 for twelve. Passes don't renew automatically.\n\n## Links\n\n- Website: <https://xpilot.one/en/>\n- Pricing: <https://xpilot.one/en/pricing/>\n"
+updated_at: "2026-12-29 08:16"
