@@ -1,0 +1,12 @@
+name: "Blotato"
+description: "Blotato schedules and publishes posts to 13 platforms, including Instagram, TikTok, YouTube, Facebook, X, LinkedIn, Threads, Pinterest and Bluesky, with comment-to-DM automations, a comment and DM inbox for Instagram and Facebook, AI images and videos, and analytics. It also offers an API and a hosted MCP server for AI agents."
+source_url: "https://www.blotato.com"
+category: "Scheduling & Publishing"
+tags:
+  - "paid"
+  - "scheduling"
+  - "api"
+  - "analytics"
+icon_url: "https://icons.duckduckgo.com/ip3/www.blotato.com.ico"
+markdown: "## Pricing\n\nPaid, with a 7-day free trial. Solo $29 a month, Team $97 a month and Agency $197 a month.\n\n## Links\n\n- Website: <https://www.blotato.com>\n- MCP server and agent skills: <https://github.com/blotato/blotato-mcp>\n- Docs: <https://help.blotato.com>\n"
+updated_at: "2026-12-30 00:00"
